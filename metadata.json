@@ -1,0 +1,6 @@
+{
+  "name": "Website Security Scanner",
+  "description": "A professional passive website security scanner that checks SSL certificates, DNS records, security headers, sitemaps, and uses Gemini AI to analyze vulnerabilities and generate compliance recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
